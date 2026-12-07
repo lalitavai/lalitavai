@@ -44,6 +44,41 @@ My current focus includes Enterprise AI adoption for Liferay/DXP platforms — c
 
 ## 🚀 Featured Enterprise AI Work
 
+## 🚀 RAGWire — Advanced RAG & Agentic AI Platform
+
+**Advanced RAG engineering project featuring Qdrant hybrid search, metadata-aware retrieval, LangGraph agents, FastAPI streaming APIs, and Chainlit integration.**
+
+RAGWire is a modular, production-oriented Retrieval-Augmented Generation (RAG) system designed for intelligent document processing, advanced information retrieval, and context-aware AI applications.
+
+### 🏗️ System Architecture
+
+<p align="center">
+  <img src="liferay-ai-integration.png"
+       alt="EWS Liferay AI Intelligence"
+       width="850">
+</p>
+
+The architecture combines intelligent document ingestion, vector storage, hybrid retrieval, agent orchestration, and conversational AI through a configurable, multi-provider framework.
+
+### ⚡ Key Engineering Capabilities
+
+- **Intelligent Document Ingestion** — PDF, DOCX, XLSX, PPTX, TXT and Markdown processing.
+- **Document Deduplication** — SHA-256 hashing to prevent redundant document processing.
+- **Smart Chunking** — Context-aware text splitting with configurable overlap.
+- **LLM-Powered Metadata Extraction** — Automated document classification and structured metadata extraction.
+- **Advanced Hybrid Search** — Dense semantic search, BM25 sparse retrieval and Reciprocal Rank Fusion (RRF).
+- **Vector Database Architecture** — Qdrant vector storage, payload indexing and metadata filtering.
+- **Agentic RAG** — LangChain tool calling, LangGraph orchestration and self-correcting retrieval workflows.
+- **Multi-Provider Architecture** — Flexible integration with cloud-based and local LLMs and embedding models.
+- **REST API Architecture** — FastAPI, OpenAI-compatible endpoints, SSE streaming and API-key authentication.
+- **Conversational AI Interface** — Chainlit integration, document uploads and interactive document Q&A.
+- **Modular Configuration** — YAML-driven architecture and Docker containerization.
+
+### 🛠️ Technology Stack
+
+Python | LangChain | LangGraph | Qdrant | FastAPI | Chainlit | FastEmbed | OpenAI | Google Gemini | Ollama | Hugging Face | Docker | YAML
+
+
 ###  From CareAgent → Liferay + Enterprise AI
 
 My recent work explores how **RAG, LLMs and Agentic AI** can be integrated into enterprise platforms without making the language model the authorization boundary.
