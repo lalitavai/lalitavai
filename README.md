@@ -79,7 +79,7 @@ The architecture combines intelligent document ingestion, vector storage, hybrid
 Python | LangChain | LangGraph | Qdrant | FastAPI | Chainlit | FastEmbed | OpenAI | Google Gemini | Ollama | Hugging Face | Docker | YAML
 
 
-###  From CareAgent → Liferay + Enterprise AI
+### 🚀 From CareAgent → Liferay + Enterprise AI
 
 My recent work explores how **RAG, LLMs and Agentic AI** can be integrated into enterprise platforms without making the language model the authorization boundary.
 
