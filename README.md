@@ -53,8 +53,8 @@ RAGWire is a modular, production-oriented Retrieval-Augmented Generation (RAG) s
 ### 🏗️ System Architecture
 
 <p align="center">
-  <img src="liferay-ai-integration.png"
-       alt="EWS Liferay AI Intelligence"
+  <img src="RAGWire Production-Ready RAG Platform.png"
+       alt="RAGWire — Advanced RAG & Agentic AI Platform"
        width="850">
 </p>
 
